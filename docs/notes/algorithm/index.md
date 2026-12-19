@@ -1,6 +1,6 @@
 # 算法设计与分析笔记
 
-[按 POJ 题号找讲解和交互演示](notes/index.md)
+[按课件顺序阅读、查找 POJ 例题和交互演示](notes/index.md)
 
 ## 入口
 
