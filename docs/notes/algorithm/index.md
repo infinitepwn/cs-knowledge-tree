@@ -20,3 +20,8 @@
 - [Lecture 8 · 动态规划（一）](notes/08-动态规划一.md)
 - [Lecture 9 · 动态规划（二）](notes/09-动态规划二.md)
 - [Lecture 10 · 动态规划（三）](notes/10-动态规划三.md)
+- [Lecture 11 · 回溯算法（一）](notes/11-回溯算法一.md)
+- [Lecture 12 · 回溯算法（二）](notes/12-回溯算法二.md)
+- [Lecture 13 · 计算复杂性理论初步](notes/13-计算复杂性理论初步.md)
+- [Lecture 14 · 随机算法](notes/14-随机算法.md)
+- [课程小结与考试说明](notes/课程小结与考试说明.md)
